@@ -1,3 +1,7 @@
+# output file 
+
+samsung_s23_flipkart_reviews_BS4.csv
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
